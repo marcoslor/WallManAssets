@@ -1,0 +1,25 @@
+{
+  "bytes_downloaded": 4973970,
+  "cycle": "2026121906",
+  "cycle_time": "2026-12-19T06:00Z",
+  "files": {
+    "gfs_wind_1000.jpg": {
+      "bytes": 248784,
+      "sha256": "4772a83ca48586ae12c0221bb9878850615e84f4af4bd38349379decb085d8e4"
+    },
+    "gfs_wind_500.jpg": {
+      "bytes": 169589,
+      "sha256": "7c27a5c293812973ece96c638fbb0741b2d397c96a7f99210cef23dc0b511234"
+    },
+    "storm_locations": {
+      "bytes": 1080,
+      "sha256": "1c6a5906d460b39f778d5b9b76a5db5a4a9868ef39dee42f88be2c49f8daac78"
+    }
+  },
+  "generated": "2026-12-19T15:27:53Z",
+  "source": "NOAA Global Forecast System (GFS) 0.25 degree, AWS Open Data bucket noaa-gfs-bdp-pds (public domain)",
+  "storm_count": 90,
+  "storm_forecast_hour": 1,
+  "storm_proxy": "CAPE x convective precipitation rate (Romps et al. 2014), ocean x0.1",
+  "wind_forecast_hour": 0
+}
